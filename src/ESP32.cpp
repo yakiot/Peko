@@ -97,10 +97,10 @@ void publishMetric(const char* name, float value, uint32_t& lastNotify) {
 #define CAN_RX 4
 
 // ATGM336H-5N GPS Pins (ESP32-C3)
-// GPS_RX = GPIO7
-// GPS_TX = GPIO6
-#define GPS_RX 7
-#define GPS_TX 6
+// GPS_RX = GPIO6
+// GPS_TX = GPIO7
+#define GPS_RX 6
+#define GPS_TX 7
 
 static bool canReady = false;
 static uint32_t canRxCount = 0;
